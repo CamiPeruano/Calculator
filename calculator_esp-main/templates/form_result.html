@@ -1,0 +1,23 @@
+<!-- Crear una página que emita los datos del usuario -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados del formulario</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <main class="result">
+        <h1>Resultados del formulario</h1>
+
+        <div class="result__data">
+            <p>Nombre: {{ name }}</p>
+            <p>Email: {{ email }}</p>
+            <p>Dirección: {{ address }}</p>
+            <p>Fecha: {{ date }}</p>
+        </div>
+    </main>
+</body>
+</html>
